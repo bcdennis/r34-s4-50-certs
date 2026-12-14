@@ -1,4 +1,4 @@
-# R34 Results for Colin N. Kupitz: `50 ≤ C(S_4) ≤ 56` (Verified) & Ladder Pendant Findings
+# R34 Results: `50 ≤ C(S_4) ≤ 56` (Verified) & Ladder Pendant Findings
 
 **Headline Result (Independently Verified in Zero-Dependency Python):**
 We improved Colin N. Kupitz's published circuit-size window for canonical 4-variable 3-SAT (`S_4 = NOT COVER(Q_4)` in the counted binary AND/OR + unary NOT basis, `e20-p-vs-np.html` v0.3) from **`45 ≤ C(S_4) ≤ 56`** to **`50 ≤ C(S_4) ≤ 56`**—raising the proved lower bound by **+5 gates** and cutting the open gap from 11 gates down to **6**.
