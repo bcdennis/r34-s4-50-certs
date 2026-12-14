@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Consolidated Repository Notice:** This repository has been consolidated into **[`bcdennis/protected-graph-circuit-complexity`](https://github.com/bcdennis/protected-graph-circuit-complexity)** (under [`prior_tracks/r34-circuit-bounds/s4-lower-bound/`](https://github.com/bcdennis/protected-graph-circuit-complexity/tree/main/prior_tracks/r34-circuit-bounds/s4-lower-bound)).
+>
+> See **[`LEAN_VERIFICATION_STATUS.md`](https://github.com/bcdennis/protected-graph-circuit-complexity/blob/main/LEAN_VERIFICATION_STATUS.md)** for what is now pure Lean 4.36.0 verified vs. what remains Python/C++ verified (`50 <= C(S_4) <= 56` JSONL certificates remain hosted on this repo's `v1.0.0` release for backward-compatible downloads).
+
+---
+
 # R34 Results: `50 ≤ C(S_4) ≤ 56` (Verified) & Ladder Pendant Findings
 
 **Headline Result (Independently Verified in Zero-Dependency Python):**
