@@ -1,0 +1,7 @@
+# Large JSONL certificates are distributed via GitHub Releases (v1.0.0)
+*.jsonl
+*.jsonl.gz
+
+# Compiled C++ binaries
+gen_s4_50_cert
+ub_q4_heal
